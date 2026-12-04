@@ -46,9 +46,3 @@
   command = "pnpm dev:pwa"
   port = 3000
 
-# Disable automatic Next.js plugin for static export
-[[plugins]]
-  package = "@netlify/plugin-nextjs"
-
-  [plugins.inputs]
-  disable = true
