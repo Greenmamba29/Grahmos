@@ -28,9 +28,9 @@ jobs:
           fetch-depth: 0
 
       - name: Setup PNPM
+        # Version comes from package.json "packageManager"; also passing one here made
+        # pnpm/action-setup fail with "Multiple versions of pnpm specified".
         uses: pnpm/action-setup@v4
-        with:
-          version: ${{ env.PNPM_VERSION }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v4

@@ -17,7 +17,7 @@
       "default": "./dist/client.js"
     },
     "./server": {
-      "types": "./dist/server.d.ts", 
+      "types": "./dist/server.d.ts",
       "import": "./dist/server.js",
       "default": "./dist/server.js"
     }
@@ -28,7 +28,13 @@
     "dev": "tsc -p . --watch",
     "clean": "rm -rf dist"
   },
-  "keywords": ["gpt-oss", "semantic-search", "ai", "p2p", "real-time"],
+  "keywords": [
+    "gpt-oss",
+    "semantic-search",
+    "ai",
+    "p2p",
+    "real-time"
+  ],
   "author": "",
   "license": "Apache-2.0",
   "dependencies": {
@@ -44,6 +50,7 @@
   "devDependencies": {
     "@types/node": "^20.0.0",
     "@types/ws": "^8.5.12",
-    "@types/uuid": "^10.0.0"
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.5.4"
   }
 }
