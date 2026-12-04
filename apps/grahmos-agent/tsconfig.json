@@ -28,13 +28,5 @@
       "@packages/*": ["../../packages/*"]
     }
   },
-  "include": ["src/**/*"],
-  "references": [
-    { "path": "../../packages/ui" },
-    { "path": "../../packages/search-core" },
-    { "path": "../../packages/ai" },
-    { "path": "../../packages/p2p-delta" },
-    { "path": "../../packages/crypto-verify" },
-    { "path": "../../packages/local-db" }
-  ]
+  "include": ["src/**/*"]
 }
