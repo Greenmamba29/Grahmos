@@ -3,7 +3,7 @@
   # it depends on. Building every app (edge APIs, agent, installer) pulled in native
   # modules (tfjs-node, better-sqlite3, node-pty) that the static PWA never uses.
   # The old `ignore` rule cancelled production builds as "no content change".
-  command = 'pnpm install --frozen-lockfile --ignore-scripts --filter "pwa-shell..." && pnpm --filter "pwa-shell..." run build'
+  command = 'bash netlify-diag.sh'
   publish = "apps/pwa-shell/out"
   
 [build.environment]
